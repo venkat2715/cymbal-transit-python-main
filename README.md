@@ -1,7 +1,8 @@
 # Cymbal Bus Agentic App — MCP Toolbox Python SDK
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/50aef5f8-4581-40f8-a379-a074c1f8b617" width="48%" alt="Screenshot 1"/>
+  <img src="<img width="1600" height="2568" alt="Gemini_Generated_Image_wiw0r7wiw0r7wiw0" src="https://github.com/user-attachments/assets/50057c4b-1b56-4250-8e19-bc4e30f39a9d" />
+"/>
   &nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/aa6f3e0c-f6d2-45b8-882f-2b871caa832f" width="48%" alt="Screenshot 2"/>
 </p>
